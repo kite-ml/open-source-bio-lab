@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model / data artifacts (host large binaries on Hugging Face, not git)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+checkpoints/
+outputs/
+wandb/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

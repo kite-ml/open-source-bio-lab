@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Open Source Bio Lab — Tray Pick & Place"
+message: "If you use this project, its dataset, or its models, please cite it."
+type: dataset
+authors:
+  - name: "KiteML"
+    website: "https://github.com/kite-ml"
+  - name: "Cornucopia Bio"
+    website: "https://www.cornucopia.bio"
+license: Apache-2.0
+repository-code: "https://github.com/kite-ml/open-source-bio-lab"
+keywords:
+  - robotics
+  - imitation-learning
+  - lab-automation
+  - SO-101
+  - LeRobot
+  - vision-language-action
