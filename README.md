@@ -4,7 +4,7 @@
 
 **Teaching a low-cost robot arm to automate repetitive lab handling tasks — fully open source.**
 
-A collaboration between [**KiteML**](https://github.com/kite-ml) and [**Cornucopia Bio**](https://www.cornucopia.bio)
+A collaboration between [**Kite**](https://kiteml.com) and [**Cornucopia Bio**](https://www.cornucopia.bio)
 
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-so101--v3--tray--pick--place-yellow)](https://huggingface.co/datasets/kiteml/so101-v3-tray-pick-place)
 [![Models](https://img.shields.io/badge/🤗%20Models-6%20policies-orange)](https://huggingface.co/collections/kiteml)
@@ -38,7 +38,7 @@ A single [SO-101](https://github.com/TheRobotStudio/SO-ARM100) follower arm, fit
 ```
 
 1. **Capture** — We collected human demonstrations by **teleoperating the SO-101 arm**, recording synchronized joint states, actions, and dual camera streams. This produced the [`so101-v3-tray-pick-place`](https://huggingface.co/datasets/kiteml/so101-v3-tray-pick-place) dataset in [LeRobot](https://github.com/huggingface/lerobot) v3.0 format.
-2. **Train** — Using [**Kite**](https://github.com/kite-ml) (KiteML's IDE for robotics), we trained **six different imitation-learning policies** on the same dataset — from lightweight ACT and Diffusion Policy baselines to state-of-the-art vision-language-action models (SmolVLA, π0, π0-FAST, π0.5).
+2. **Train** — Using [**Kite**](https://kiteml.com), we trained **six different imitation-learning policies** on the same dataset — from lightweight ACT and Diffusion Policy baselines to state-of-the-art vision-language-action models (SmolVLA, π0, π0-FAST, π0.5).
 3. **Deploy** — Each trained policy was deployed back to the physical robot through Kite.
 4. **Test** — We evaluated the policies on real hardware to compare their pick-and-place performance.
 
@@ -77,8 +77,10 @@ This project would not exist without the open-source robotics community:
 
 ## Who's behind it
 
-- **[KiteML](https://github.com/kite-ml)** — the IDE for robotics. Kite handles data import, training across policy architectures, deployment, and evaluation. It made the "train six policies and deploy them all" part of this project a few commands rather than a research project.
+- **[Kite](https://kiteml.com)** handles data import, training across policy architectures, deployment, and evaluation. It made the "train six policies and deploy them all" part of this project a few commands rather than a research project.
 - **[Cornucopia Bio](https://www.cornucopia.bio)** — bringing the life-science domain: the real lab tasks, the workflows worth automating, and the validation that this is useful in practice.
+
+Read the [case study](https://kiteml.com/blog/open-source-bio-lab).
 
 Our shared goal: **help labs automate the repetitive parts of science**, and do it in the open so any lab can reproduce and extend it.
 
